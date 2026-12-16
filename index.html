@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ong Jmal Labs · Star Wars filming locations in Tunisia</title>
+<meta name="description" content="Eight real filming locations of Tatooine in southern Tunisia: film-set ruins, ksour, canyons and salt flats, with a map, a timeline and a quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <span>Ong Jmal Labs</span>
+    <span>
+      <a href="#why">Why Tunisia</a><a href="#map">Map</a><a href="#places">Locations</a><a href="#timeline">Timeline</a><a href="#quiz">Quiz</a>
+    </span>
+  </nav>
+  <div class="sun a"></div><div class="sun b"></div>
+  <div class="dunes back"></div><div class="dunes"></div>
+  <h1>Tatooine is in Tunisia.</h1>
+  <p>The planet was named after the town of Tataouine. Eight places in the south of the country are still standing, from abandoned film sets to Berber granaries.</p>
+  <a class="cta" href="#places">See the locations</a>
+</header>
+
+<section id="why">
+  <div class="wrap split">
+    <div>
+      <h2>Why George Lucas chose Tunisia</h2>
+      <p>When production started on the first film, designers John Barry and Robert Watts looked for locations in Morocco and Tunisia. Tunisia offered what the story needed in one country: salt flats, dunes, canyons and houses dug into the ground.</p>
+      <p>Tunisian locations appear in every film of the first six except <em>The Empire Strikes Back</em>. In 1998 the crews came back to build new sets for the prequels, a few kilometres from places used in 1977.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Salt lake</b>Chott el Jerid gave the open desert and the Lars homestead exterior.</li>
+      <li><b>Dug-out homes</b>The Berber houses of Matmata became Luke's home.</li>
+      <li><b>Granaries</b>The ksour of Tataouine became the slave quarters of Mos Espa.</li>
+      <li><b>Dunes</b>Near Nefta, a whole spaceport town was built from scratch.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="map" class="dark">
+  <div class="wrap">
+    <h2>Where everything is</h2>
+    <p class="lead">Select a marker to jump to the location. The map is a simple diagram of southern Tunisia and positions are approximate.</p>
+    <svg id="mapsvg" viewBox="0 0 600 420" role="img" aria-label="Schematic map of the filming locations in southern Tunisia"></svg>
+  </div>
+</section>
+
+<section id="places">
+  <div class="wrap">
+    <h2>Eight locations, one desert</h2>
+    <p class="lead">Each location shows the scene that was shot there and the films that used it. Select a photo to enlarge it.</p>
+    <div class="filters" role="group" aria-label="Filter by episode">
+      <button data-ep="all" aria-pressed="true">All</button>
+      <button data-ep="IV" aria-pressed="false">Episode IV</button>
+      <button data-ep="I" aria-pressed="false">Episode I</button>
+      <button data-ep="II" aria-pressed="false">Episode II</button>
+      <button data-ep="III" aria-pressed="false">Episode III</button>
+    </div>
+    <p id="count" class="count" aria-live="polite"></p>
+    <div id="list"></div>
+  </div>
+</section>
+
+<section id="timeline" class="sandbg">
+  <div class="wrap">
+    <h2>Twenty-eight years of filming</h2>
+    <p class="lead">The dates below are release years. Crews worked in Tunisia before each release.</p>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<section id="preserve">
+  <div class="wrap split">
+    <div>
+      <h2>Sets that are disappearing</h2>
+      <p>Film sets were not made to last. The Mos Espa set has fought against sand covering the buildings and against occasional vandalism, and international fans started the "Save Mos Espa" campaign to protect it.</p>
+      <p>The ksour are different. They are real granaries built long before the films, and some, like Ksar Hadada, have been heavily restored. Today they carry both their own history and a place in cinema history.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Mos Espa</b>About twenty domed buildings remain.</li>
+      <li><b>Ong Jemel</b>Reachable only with a 4x4.</li>
+      <li><b>Sidi Driss</b>Still a working hotel.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="quiz" class="dark">
+  <div class="wrap">
+    <h2>Test yourself</h2>
+    <p class="lead">Five questions, all answered on this page.</p>
+    <div id="quizbox"></div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <h2>Sources</h2>
+    <ul class="src">
+      <li><a href="https://en.wikipedia.org/wiki/List_of_Star_Wars_filming_locations">List of Star Wars filming locations</a> (Wikipedia)</li>
+      <li><a href="https://www.smithsonianmag.com/sponsored/star-wars-tunisia-film-locations-180960144/">Star Wars film locations in Tunisia</a> (Smithsonian Magazine)</li>
+      <li><a href="https://www.lonelyplanet.com/tunisia/southern-tunisia-1331902/travel-tips-and-articles/finding-the-force-exploring-star-wars-film-sets-in-southern-tunisia/40625c8c-8a11-5710-a052-1479d27574c3">Finding the Force: Star Wars film sets in southern Tunisia</a> (Lonely Planet)</li>
+      <li><a href="https://www.atlasobscura.com/places/mos-espa-abandoned-star-wars-film-set">Mos Espa</a> (Atlas Obscura)</li>
+    </ul>
+  </div>
+</section>
+
+<footer>Ong Jmal Labs · Final project · Fan project, not affiliated with Lucasfilm.</footer>
+
+<dialog id="lb"><button id="lbclose" aria-label="Close photo">Close</button><img alt=""><p></p></dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
